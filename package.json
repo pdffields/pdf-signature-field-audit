@@ -1,0 +1,26 @@
+{
+  "name": "pdf-signature-field-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect PDF /FT /Sig digital signature fields, /ByteRange cryptographic seals, /DocMDP locks, and unsigned signature widgets locally before filling and signing.",
+  "main": "index.js",
+  "bin": {
+    "pdf-signature-field-audit": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test index.test.js"
+  },
+  "keywords": [
+    "fill-and-sign",
+    "pdf-signature",
+    "byterange",
+    "docmdp",
+    "pdf-audit",
+    "cli"
+  ],
+  "author": "PDFFields",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/fill-and-sign",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
